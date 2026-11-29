@@ -1,0 +1,12 @@
+[ 
+	{ "id": 1, "nombre": "Teclado Mecánico RGB", "precio": 45000, "categoria": "perifericos", "descripcion": "Teclado mecánico con switches red y retroiluminación RGB.", "imagen": "https://spacegamer.com.ar/img/Public/1058-producto-teclado-mecanico-redragon-kumara-black-rgb-switch-blue-6217.jpg" 
+}, 
+{ 
+	"id": 2, "nombre": "Mouse Gamer 16000 DPI", "precio": 25000, "categoria": "perifericos", "descripcion": "Mouse ergonómico con sensor óptico de alta precisión.", "imagen": "https://via.placeholder.com/200" }, 
+{ 
+	"id": 3, "nombre": "Monitor 24\" IPS 144Hz", "precio": 180000, "categoria": "monitores", "descripcion": "Monitor Full HD ideal para juegos y trabajo multitarea.", "imagen": "https://via.placeholder.com/200" 
+	
+} 
+	
+]
+
